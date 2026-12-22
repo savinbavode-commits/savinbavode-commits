@@ -2,7 +2,7 @@
 
 **Automation Engineer** based in Bengaluru, India, working at Radix Electrosystems.
 
-I work with PLC, SCADA, BMS and EMS systems, including Siemens, Schneider and Elipse platforms.
+I work with PLC, SCADA, BMS and EMS systems.
 
 ## Main interest
 
@@ -17,4 +17,4 @@ Building new software and websites with AI, Python and IIoT — and exploring ne
 
 ## Tech focus
 
-PLC · SCADA · BMS · EMS · Siemens · Schneider · Elipse · Python · IIoT · AI software & website development
+PLC · SCADA · BMS · EMS · Python · IIoT · AI software & website development

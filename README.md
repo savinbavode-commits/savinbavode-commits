@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Savin Chandran 👋
 
-<!--
-**savinbavode-commits/savinbavode-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Automation Engineer** based in Bengaluru, India, working at Radix Electrosystems.
 
-Here are some ideas to get you started:
+I work with PLC, SCADA, BMS and EMS systems, including Siemens, Schneider and Elipse platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main interest
+
+Building new software and websites with AI, Python and IIoT — and exploring new findings and innovations that connect industrial automation with modern software.
+
+## Projects and areas of work
+
+- **Modscan live data** — working with live industrial data
+- **PID** — process control and tuning
+- **EV test bench** — electric vehicle testing
+- **Machine refurbishment** — restoring and upgrading machines
+
+## Tech focus
+
+PLC · SCADA · BMS · EMS · Siemens · Schneider · Elipse · Python · IIoT · AI software & website development
